@@ -1,0 +1,62 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    background-color: #ffffff;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  .logo img {
+    height: 50px;
+  }
+  
+  .navLinks {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .navLinks li {
+    cursor: pointer;
+    font-weight: 500;
+    color: #333;
+    transition: color 0.3s ease;
+  }
+  
+  .navLinks li:hover {
+    color: #ff6600;
+  }
+  
+  .navActions {
+    display: flex;
+    gap: 1rem;
+  }
+  
+  .loginButton {
+    display: flex; /* Makes items inside align in a row */
+    align-items: center; /* Vertically centers the image and text */
+    gap: 8px; /* Adds space between the image and text */
+    padding: 8px 16px; /* Optional: Adjust button padding */
+    border: none; /* Optional: Remove default border */
+    background-color: #03081F;
+    border-radius: 30px;
+    color: white; /* Optional: Customize background */
+    cursor: pointer; /* Optional: Show pointer on hover */
+  }
+  
+  .loginImage {
+    width: 20px; /* Adjust to fit your design */
+    height: 20px; /* Maintain consistent size */
+  }
+  
+  
+  .cartButton:hover,
+  .loginButton:hover {
+    background-color: #ff6600;
+    color: #fff;
+  }
+  

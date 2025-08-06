@@ -4,6 +4,12 @@
     width: 100%;
     height: 100vh; /* Full screen height */
   }
+  .error {
+    color: red;
+    font-size: 0.9rem;
+    margin-top: 5px;
+  }
+  
   
   /* Form Section (50% width) */
   .formContainer {
@@ -56,6 +62,36 @@
     border: 1px solid #ccc;
     border-radius: 15px;
   }
+  .adminButtonContainer {
+    position: absolute;
+    top: 1rem; 
+    left: 5rem; 
+    z-index: 10; 
+}
+
+.adminButton {
+    background-color: orange; 
+    color: white;
+    border: 2px solid black; 
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: inline-block; 
+    white-space: nowrap;
+    height: auto; 
+    width: auto; 
+    min-width: 120px; 
+    text-align: center; 
+}
+
+/* Hover effect */
+.adminButton:hover {
+    background-color: #388E3C; /* Darker green on hover */
+    border-color: #2E7D32; 
+}
+
+
   
   .button {
     background-color: orange;
@@ -88,11 +124,11 @@
   }
   
   .heroImage {
-    max-width: 95%;
-    max-height: 90%;
+    max-width: 97%;
+    max-height: 93%;
     border-radius: 10px;
     object-fit: cover;
-    margin-left: 20rem;
+    margin-left: 10rem;
   }
   /* Add smooth transition */
 .formContainer {

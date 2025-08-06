@@ -2,7 +2,8 @@ import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Form from "./Components/Form";
 import Footer from "./Components/Footer";
-import HomePage from "./Components/HomePage";
+import HomePage from "./Pages/HomePage";
+import Adminsignup from "./Pages/Adminsignup"; 
 
 const App = () => {
   return (
@@ -15,6 +16,7 @@ const App = () => {
 
           {/* Route for the HomePage */}
           <Route path="/home" element={<HomePage />} />
+          <Route path="/admin-signup" element={<Adminsignup />} />
 
           {/* Fallback or Error Page (Optional) */}
           <Route

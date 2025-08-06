@@ -1,0 +1,150 @@
+
+
+  
+  .heroText {
+    text-align: left;
+    max-width: 50%;
+  }
+  
+  .heroText p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 0.5rem;
+    margin-left: 5rem;
+    margin-top: 10rem;
+  }
+  
+  .heroText h1 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 1rem;
+    margin-left: 5rem;
+  }
+  
+  .orangeText {
+    color: #ff6600;
+  }
+  
+  .searchBox {
+    display: flex;
+    gap: 0.5rem;
+    margin-left: 5rem;
+  }
+  
+  .searchInput {
+    flex: 1;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .searchButton {
+    padding: 0.5rem 1rem;
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .searchButton:hover {
+    background-color: #e05500;
+  }
+  
+  .heroImage img {
+    width: 30rem;
+    height: auto;
+    display: block;
+  margin-left: 40rem;
+  z-index: 2;
+ 
+    
+  }
+  
+  .heroSteps {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+    position: relative;
+  }
+  
+  .heroSection {
+    position: relative; /* Enable absolute positioning for child elements */
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem;
+    width: 90%; /* Occupy 90% of the screen width */
+    height: 80vh; /* Occupy 80% of the viewport height */
+    margin: 2rem auto; /* Margin between navbar and heroSection */
+    background-color: #f9f9f9; /* Background color */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Optional: Add shadow for design */
+    border-radius: 8px; /* Optional: Smoothen edges */
+    border: 2px solid #ccc; /* Add a border with gray color */
+    box-sizing: border-box; /* Include padding and border in height/width */
+    overflow: hidden; /* Prevent overflow of child elements */
+}
+
+.orangeContainer {
+    position: absolute; /* Position within the .heroSection */
+    bottom: 12rem; /* Stick to the bottom */
+    right: -2px; /* Adjust to account for border thickness */
+    width: 23rem; /* Adjust size as needed */
+    z-index: 1; /* Ensure it appears above other content */
+    
+}
+
+  
+  .orangeImage {
+    /* Ensure it scales with its container */
+    height: 29rem;
+   
+  }
+  
+  .girlImage {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 25rem;
+    width: 17rem; /* Adjust size as needed */
+  }
+  
+  .step {
+    position: absolute;
+    text-align: center;
+    width: 50%;
+    height: 5rem;
+    background-color: white;
+  }
+  
+  .step p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+  }
+  
+  .stepText {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #333;
+  }
+  
+  .step:nth-child(3n+1) {
+    top: 10%;
+    left: 50%; /* Adjust to place Step 1 at the top */
+
+  }
+  
+  .step:nth-child(3n+2) {
+    top: 50%; /* Adjust to place Step 2 in the middle */
+    transform: translateY(-50%); /* Center vertically */
+    left: 40%;
+  }
+  
+  .step:nth-child(3n+3) {
+    bottom: 10%; /* Adjust to place Step 3 at the bottom */
+    left: 50%;
+  }
+  

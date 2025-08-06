@@ -1,0 +1,33 @@
+.promoBar {
+    display: flex; /* Flexbox layout */
+    align-items: flex-start; /* Aligns items to the top */
+    justify-content: space-between; /* Pushes 'My Cart' to the right */
+    padding: 0; /* Removes any internal spacing */
+    margin: 0; /* Removes any external spacing */
+    background-color: #f8f8f8; /* Optional: Set a background color */
+    width: 90%; /* Ensure it spans the width of the container */
+    margin-left: 5rem;
+  }
+  
+  .promoCode {
+    font-weight: bold; /* Optional: Makes the promo code bold */
+    color: #ff5733; /* Optional: Set promo code color */
+  }
+  
+  .Location {
+    margin-left: 10px; /* Adds some spacing to the left of location */
+  }
+  
+  .cartButton {
+    margin: 0; /* Ensures no gap from the top */
+    align-self: flex-start; /* Keeps the button at the top */
+    background-color: #028643; /* Button background color */
+    color: white; /* Text color */
+    border: none; /* Removes default border */
+    border-bottom: 25px  ; /* Adds a 5px bottom border with a slightly darker green */
+    padding: 8px 16px; /* Button padding */
+    cursor: pointer; /* Changes cursor to pointer */
+    width: 10rem; /* Button width */
+    border-bottom-left-radius: 7px; /* Rounds the bottom-left corner */
+    border-bottom-right-radius: 7px;
+  }
